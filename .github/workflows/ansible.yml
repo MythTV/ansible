@@ -70,9 +70,9 @@ jobs:
           - desc: 'Fedora 45'
             image: 'quay.io/fedora/fedora:45'
             ansibleopts: '--limit localhost'
-          - desc: 'Fedora Rawhide'
-            image: 'quay.io/fedora/fedora:rawhide'
-            ansibleopts: '--limit localhost'
+          # desc: 'Fedora Rawhide'  # Fails: dnf5_fedora | Enable the RPM Fusion repository (rawhide) on github
+          # image: 'quay.io/fedora/fedora:rawhide'
+          # ansibleopts: '--limit localhost'
 
           # CentOS group
           - desc: 'CentOS 9 Stream'
