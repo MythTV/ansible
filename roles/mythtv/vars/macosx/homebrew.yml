@@ -15,6 +15,7 @@ packages:
  - autoconf
  - automake
  - ccache
+ - coreutils
  - cmake
  - cpanminus
  - curl
