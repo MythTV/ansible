@@ -15,6 +15,9 @@ instruction_text: 'Please include the following with any issues or questions'
 # added for situations where the package manger does not provide perl modules (e.g. homebrew)
 cpanm_active: false
 
+# Set this to true to load Qt6 packages rather than Qt5:
+qt6: true
+
 # Python Virtual Environment.
 # 2025/03/24, turned this on and ALL actions at github worked.
 # Need to verify the path is OK with everyone.
