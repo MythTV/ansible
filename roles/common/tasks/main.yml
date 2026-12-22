@@ -7,6 +7,10 @@
 
 ---
 
+- name: Qt6 note
+  debug:
+    msg: "Qt6 is now the default. See README.md to use Qt5"
+
 - name: Do limit checks when using hosts.yml
   when:
     inventory_file is search("/hosts.yml$") and (

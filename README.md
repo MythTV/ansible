@@ -72,16 +72,9 @@ instructions for building MythTV using it, use following:
 ```--extra-vars='{"venv_active":true}' ```
 ```--extra-vars='{"venv_path":"something other than ~/.virtualenvs/mythtv"}' ```
 
-### Qt6 Support (non-macOS)
-For Qt6 support, add this:
+For Qt5 support (Qt6 is the default), add this:
 
-``` --extra-vars='{"qt6":true}' ```
-
-### Qt5 Support (macOS)
-Qt6 is the default for macOS on both macports and homebrew.  To enable Qt5 for
-macports or homebrew, add this:
-
-``` --extra-vars='{"qt5":true}' ```
+``` --extra-vars='{"qt6":false}' ```
 
 #### macOS Homebrew Users
 To disable the sudo / become prompt run add
