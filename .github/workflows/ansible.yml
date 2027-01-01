@@ -179,14 +179,20 @@ jobs:
     strategy:
       matrix:
         os:
-          - desc: 'macOS 15 (Sequoia) intel'
-            runner: 'macos-15-intel'
-            ansibleopts: '--limit localhost'
-            ansibleoverides: 'ANSIBLE_BECOME=False ANSIBLE_BECOME_ASK_PASS=False'
           - desc: 'macOS 26 (Tahoe) arm64'
             runner: 'macos-26'
             ansibleopts: '--limit localhost'
             ansibleoverides: 'ANSIBLE_BECOME=False ANSIBLE_BECOME_ASK_PASS=False'
+          # From the Sequoia workflow 12/31/2026:
+          # Apple have dropped Intel x86_64 support in macOS Golden Gate (27).
+          # GitHub Actions are dropping macOS Intel x86_64 runners in 2027.
+          # Homebrew is a non-profit project run entirely by volunteers, not employees.
+          # If the biggest companies in the world cannot support macOS Intel x86_64
+          # any longer, sadly neither can we.
+          # desc: 'macOS 15 (Sequoia) intel'
+          # runner: 'macos-15-intel'
+          # ansibleopts: '--limit localhost'
+          # ansibleoverides: 'ANSIBLE_BECOME=False ANSIBLE_BECOME_ASK_PASS=False'
 
       fail-fast: false
 
